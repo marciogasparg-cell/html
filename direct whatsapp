@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoria de Vistos - Maxwell Gaspar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --accent-color: #fbbf24; /* Cor dourada para passar confiança */
+            --whatsapp-color: #25d366;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 20px;
+            margin: 0;
+        }
+
+        .profile-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-color);
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: var(--accent-color);
+            margin-top: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .btn {
+            background-color: var(--card-bg);
+            text-decoration: none;
+            color: white;
+            padding: 18px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+        }
+
+        .btn i {
+            font-size: 1.4rem;
+            margin-right: 15px;
+            width: 30px;
+            text-align: center;
+        }
+
+        /* Botão de Ligar */
+        .btn-call { border-left: 5px solid #3b82f6; }
+        /* Botão de WhatsApp */
+        .btn-wa { border-left: 5px solid var(--whatsapp-color); }
+
+        .price-card {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            border: 1px dashed #475569;
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .price-item:last-child { border: none; }
+    </style>
+</head>
+<body>
+
+    <img src="perfil.jpg" alt="Maxwell Gaspar" class="profile-pic">
+    <h1 style="margin:0;">Maxwell Gaspar</h1>
+    <p style="color:#94a3b8; margin-bottom:20px;">Especialista em Processos de Visto</p>
+
+    <div class="container">
+        
+        <div class="section-title">Atendimento Direto</div>
+        
+        <a href="tel:+244927690914" class="btn btn-call">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+                <strong>Ligar para o Agente</strong><br>
+                <small>Falar agora por chamada</small>
+            </div>
+        </a>
+
+        <a href="https://wa.me/244927690914?text=Olá,%20gostaria%20de%20reservar%20uma%20consulta%20sobre%20o%20processo%20de%20vistos." target="_blank" class="btn btn-wa">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+                <strong>Reservar Consulta</strong><br>
+                <small>Agendar horário no WhatsApp</small>
+            </div>
+        </a>
+
+        <div class="section-title">Tabela de Preços (Estimativa)</div>
+        
+        <div class="price-card">
+            <div class="price-item">
+                <span>Visto de Curta Duração</span>
+                <strong>350 €</strong>
+            </div>
+            <div class="price-item">
+                <span>Visto de Longa Duração</span>
+                <strong>450 €</strong>
+            </div>
+            <div class="price-item">
+                <span>Taxa de Consultoria</span>
+                <strong>Sob Consulta</strong>
+            </div>
+            <p style="font-size:0.7rem; color:#94a3b8; margin-top:10px; text-align:center;">
+                *Valores sujeitos a alteração conforme a taxa de câmbio.
+            </p>
+        </div>
+
+        <div class="section-title">Minhas Redes Sociais</div>
+        <a href="https://www.tiktok.com/@maxwellgaspar/video/7494392681901198597?lang=pt" target="_blank" class="btn">
+            <i class="fab fa-tiktok"></i> <span>TikTok</span>
+        </a>
+        <a href="https://www.instagram.com/p/DRVUWCDia3Z/" target="_blank" class="btn">
+            <i class="fab fa-instagram"></i> <span>Instagram</span>
+        </a>
+
+    </div>
+
+    <p style="margin-top:30px; font-size:0.8rem; color:#475569;">© 2025 Maxwell Gaspar Consultoria</p>
+
+</body>
+</html>
